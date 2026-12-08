@@ -49,12 +49,12 @@ Several tools exist for the annotation of geological samples and integration wit
 
 |Software|Description|Access|
 |---|---|---|
-|GeoStar μGIS TM [@GeoStar]|Manual and automatic sample point selection. Image importation from any source, such as SEM. Integration with ICP-MS systems and automatic instrument control.|Proprietary software package written for use in RESOlution instruments, requiring a paid license.|
-|ImageJ (FIJI) [@ImageJ]|Many available plugins and features allow customization of the software to perform a variety of tasks.|Free and open source.|
-|Quartz PCI [@QuartzPCI]|PCI allows for SEM image annotation and measurement of features.|Requires a paid license.|
-|uScope Navigator [@uScopeNavigator]|Capable of image processing such as gamma, contrast and bilateral smoothing filters in addition to ROI annotation. May not be compatible with all laser ablation systems.|Requires a paid license/comes with their microscope systems.|
-|MIPAR [@MIPAR]|Capable of analysing SEM images and creating annotations with locations recorded.|Requires a paid license.|
-|PIBC [@PIBC]|A plugin for QGIS which provides tools to import SEM images and associated metadata.|Free and open source.|
+|GeoStar μGIS™ [@NorrisScientific]|Manual and automatic sample point selection. Image importation from any source, such as SEM. Integration with ICP-MS systems and automatic instrument control.|Proprietary software package written for use in RESOlution instruments, requiring a paid license.|
+|ImageJ (FIJI) [@Schindelin:2012]|Many available plugins and features allow customization of the software to perform a variety of tasks.|Free and open source.|
+|Quartz PCI [@QuartzImagingCorporation:1993]|PCI allows for SEM image annotation and measurement of features.|Requires a paid license.|
+|uScope Navigator [@MicroscopesInternational]|Capable of image processing such as gamma, contrast and bilateral smoothing filters in addition to ROI annotation. May not be compatible with all laser ablation systems.|Requires a paid license/comes with their microscope systems.|
+|MIPAR™ [@Sosa:2014]|Capable of analysing SEM images and creating annotations with locations recorded.|Requires a paid license.|
+|PIBC [@Kitajima:2020]|A plugin for QGIS which provides tools to import SEM images and associated metadata.|Free and open source.|
 
 Table: \label{tab:table1}
 
